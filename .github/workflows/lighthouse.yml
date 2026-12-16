@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
       - name: Run audit
         id: lighthouse
-        uses: treosh/lighthouse-ci-action@12.6.2
+        uses: treosh/lighthouse-ci-action@13.8.0
         with:
           urls: ${{ vars.URL }}
           runs: 3
