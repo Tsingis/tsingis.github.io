@@ -15,7 +15,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
     '.github/workflows/lighthouse.yml':
         - 'actions/checkout@v7.0.1'
-        - 'treosh/lighthouse-ci-action@13.8.0'
+        - 'treosh/lighthouse-ci-action@13.9.0'
     '.github/workflows/playwright.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
@@ -91,8 +91,8 @@ dependencies:
         commit: 'sha1-6ffdbaa3be476b3431f7275c26966ef32ff60337'
         owner_id: 54197850
         repo_id: 281705852
-    'treosh/lighthouse-ci-action@13.8.0':
-        ref: '13.8.0'
-        commit: 'sha1-f7e634c1119b73c70851271c2182a2be93d762a1'
+    'treosh/lighthouse-ci-action@13.9.0':
+        ref: '13.9.0'
+        commit: 'sha1-f7fbad214a576787230bb9581f4137bc3cbef008'
         owner_id: 30832600
         repo_id: 210552904
